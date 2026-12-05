@@ -32,6 +32,7 @@ CRYSTAL_3215-2P.step,OK,body/epoxy metal/gold,
 CRYSTAL_3225-2P.step,OK,body/ceramic_black metal/tin,
 DIODE-SMB_DO-214AA.STEP,OK,body/epoxy metal/tin marking/white,
 DIODE-SMB_DO-214AA_BIDIRECTIONAL.step,OK,body/epoxy metal/tin,
+DIODE-SOD-123.step,OK,body/epoxy metal/tin marking/white,imported 2026-12-03
 DIODE-SOD-123FL.STEP,OK,body/epoxy metal/tin marking/white,
 DIODE-SOD-323.stp,OK,body/epoxy metal/tin,
 DPAK_TO-252AA.step,OK,body/epoxy metal/tin,
@@ -63,8 +64,12 @@ LQFP-176-24x24.stp,OK,body/epoxy metal/tin,
 LQFP-48-7x7.step,OK,body/epoxy metal/tin,
 LQFP-64-10x10.stp,OK,body/epoxy metal/tin marking/white,
 MOSFET-CSD19531Q5A.stp,OK,body/epoxy metal/tin metal/copper,
+PDFN-8-3.3X3.3.STEP,OK,body/epoxy metal/tin marking/white,imported 2026-12-03
+PDFN5x6-8.step,OK,body/epoxy metal/tin_bright,imported 2026-12-04
 POTENTIOMETER-SVR12.step,OK,plastic/white plastic/brown metal/nickel plastic/black,brown part assumed plastic slider/base; grey parts assumed metal
+PTC_Fuse-0805.step,OK,body/alumina metal/tin body/overcoat,imported 2026-12-02
 PUSHBUTTON-TS_1088_AR02016.STEP,OK,plastic/black metal/nickel,
+QFN3x3-16.step,OK,plastic/black metal/tin_bright,imported 2026-12-05
 RESISTOR-0402.stp,OK,metal/tin body/alumina body/overcoat,
 RESISTOR-0603.stp,OK,body/alumina metal/tin body/overcoat,
 RESISTOR-0805.stp,OK,body/alumina metal/tin body/overcoat,
