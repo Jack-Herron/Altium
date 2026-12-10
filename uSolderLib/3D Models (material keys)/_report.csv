@@ -22,6 +22,7 @@ CONNECTOR_PM254-1-10-Z-8.5.step,OK,plastic/black metal/gold,
 CONNECTOR_PM254-1-15-Z-8.5.step,OK,plastic/black metal/gold,
 CONNECTOR_USBA_87583-3010RPALF.step,OK,plastic/black metal/nickel metal/tin,
 CONNECTOR_USBC_TYPE-C-31-M-12.step,OK,metal/nickel plastic/black metal/gold,
+CONNECTOR_USBC_USB4110-GF-A.step,OK,metal/silver body/epoxy metal/gold,imported 2026-12-09
 CONNECTOR_WJ15EDGRC-3.81-05P-14-00A-CAN.step,OK,plastic/green metal/gold marking/white marking/black marking/red plastic/grey_dark marking/blue,imported 2026-11-27
 CONNECTOR_WJ15EDGRC-3.81-05P-14-00A-PLUG.step,OK,plastic/green metal/nickel,
 CONNECTOR_WJ15EDGRC-3.81-05P-14-00A-WITH-PLUG.step,OK,plastic/green metal/nickel metal/gold,
@@ -90,6 +91,7 @@ SOT-23-8.stp,OK,body/epoxy metal/tin,
 SOT-363-6.step,OK,body/epoxy metal/tin marking/white,
 SOT-5X3-8.step,OK,body/epoxy metal/tin marking/white,
 SOT-8015.step,OK,body/epoxy metal/tin,
+SOT89-3.step,OK,body/epoxy metal/tin_bright,imported 2026-12-10
 SPEAKER-AS01506MS-SC15-WP-2-R.step,OK,plastic/black plastic/white metal/nickel metal/gold,"light parts guessed: membrane white, terminals gold"
 SWITCH_SMXS-06K-TP.step,OK,plastic/black metal/gold plastic/white,
 TACTILE-SWITCH_TS-1088-AR02016.step,OK,plastic/black metal/nickel,
@@ -97,6 +99,7 @@ TACTILE_SWITCH-B3U-1000P.STEP,OK,plastic/natural metal/nickel plastic/black,
 TACTILE_SWITCH-EVQ-PUL02K.stp,OK,plastic/black metal/nickel,
 TESTPOINT_RH-5019.step,OK,metal/tin,
 TSOPII-54-10.2.STEP,OK,body/epoxy metal/tin marking/white,
+TSOT23-16.step,OK,body/epoxy metal/tin_bright,imported 2026-12-09
 TSSOP-16-EP-4.4.step,OK,body/epoxy metal/tin,
 TSSOP-20-4.4.step,OK,body/epoxy metal/tin,
 USBA_CONNECTOR-12401826E412A.stp,EXCLUDED,,"single fused solid, no colours: shell, housing and contacts cannot be separated - remodel or recolour in CAD"
